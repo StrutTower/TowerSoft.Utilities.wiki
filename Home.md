@@ -5,8 +5,8 @@
 
 [Enumerable Extensions](Enumerable%20Extensions)
 
-[EnumUtilities](EnumUtilities)
+[Enum Utilities](Enum%20Utilities)
 
-[ObjectExtensions](ObjectExtensions)
+[Object Extensions](Object%20Extensions)
 
-[StringExtensions](StringExtensions)
+[String Extensions](String%20Extensions)
