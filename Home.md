@@ -3,7 +3,7 @@
 
 ## Utilities
 
-[Enumerable Extensions](Enumerable_Extensions)
+[Enumerable Extensions](EnumerableExtensions)
 
 [EnumUtilities](EnumUtilities)
 
