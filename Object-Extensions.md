@@ -1,7 +1,7 @@
 # Object Extensions
 
 ## TrimProperties()
-Detects any string properties on the object and runs the [SafeTrim()](String%20Extensions) function on them. Does not run recursively.
+Detects any string properties on the object and runs the [SafeTrim()](String%20Extensions#safetrim) function on them. Does not run recursively.
 
 ```csharp
 Person person = new() {
